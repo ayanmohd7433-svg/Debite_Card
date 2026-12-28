@@ -1,0 +1,100 @@
+*{
+    padding:0px;
+    margin:0px;
+}
+#front{
+    height:40vh;
+    width:30vw;
+    background-color: rgb(246, 92, 37);
+    margin-left:30vw;
+    margin-top:25vh;
+    border-radius:15px;
+    background-image: url("atmbackground.png");
+    background-size:cover;
+}
+#logo{
+    margin-left:7px;
+    margin-top:-10px;
+}
+#chip{
+    margin-left:4vw;
+    margin-top:-20vh;
+}
+#wifi{
+    margin-bottom:2.50vh;
+    margin-top:-60px;
+    margin-left:-0.75vw;
+}
+.number {
+    position: absolute;
+    top: 46%;
+    left: 34%;
+    color: black;
+    letter-spacing: 2px;
+}
+#valid{
+    font-size:6px;
+    margin-left:3.7vw;
+    position:absolute;
+    top:52.9%;
+    font-weight:normal;
+}
+#form{
+    font-size:6px;
+    margin-left:3.7vw;
+    position:absolute;
+    top:54.1%;
+    font-weight:normal;
+}
+#mm{
+    margin-left:6.5vw;
+    position:absolute;
+    top:52.5%;
+    font-size:13px;
+    font-weight: 130px;
+}
+#valid2{
+    font-size:6px;
+    margin-left:13vw;
+    position:absolute;
+    top:52.9%;
+}
+#upto{
+    font-size:6px;
+    margin-left:13vw;
+    position:absolute;
+    top:54.1%;
+    font-weight:normal;
+}
+#mm2{
+    margin-left:15.7vw;
+    font-size:13px;
+    position:absolute;
+    top:52.5%;
+    font-weight:130px;
+}
+#name{
+    margin-left:3.7vw;
+    position:absolute;
+    top:55.9%;
+    font-weight:normal;
+    font-size:13px;
+    font-family: wide fonts;
+}
+#diss{
+    margin-left:4.9vw;
+    font-size:7px;
+    position:absolute;
+    top:61.2%;
+    display:inline;
+}
+#circle{
+    margin-left:21vw;
+    position:absolute;
+    top:24.11%;
+}
+#rupay{
+    margin-left:23vw;
+    position:absolute;
+    top:55%;
+}
